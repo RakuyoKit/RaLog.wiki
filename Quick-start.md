@@ -32,7 +32,7 @@ In addition to the `debug` flag used above, `RaLog` also provides other **6** lo
 | success | ✅ Success | `Log.success(...)` | `Any?` |
 | error | ❌ Error | `Log.error(...)` | `Any?` |
 | deinit | ⁉️ Deinit | `Log.deinit(...)` | `AnyObject?` |
-| jump | 👋 Jump | `Log.appear(...)`, `Log.disappear(...)` | `UIViewController` 泛型 |
+| jump | 👋 Jump | `Log.appear(...)`, `Log.disappear(...)` | `UIViewController` Generic |
 | javascript |🔥 Javascript| `Log.javascript(...)` | `Any?` |
 
 
