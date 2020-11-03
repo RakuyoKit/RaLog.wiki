@@ -7,5 +7,5 @@
 ### 中文
 
 #### [快速开始](https://github.com/rakuyoMo/RaLog/wiki/快速开始)
-#### [快速开始](https://github.com/rakuyoMo/RaLog/wiki/构成要件)
+#### [构成要件](https://github.com/rakuyoMo/RaLog/wiki/构成要件)
 
