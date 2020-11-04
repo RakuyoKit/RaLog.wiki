@@ -9,4 +9,6 @@
 #### [快速开始](https://github.com/rakuyoMo/RaLog/wiki/快速开始)
 #### [构成组件](https://github.com/rakuyoMo/RaLog/wiki/构成组件)
 #### [高级功能](https://github.com/rakuyoMo/RaLog/wiki/高级功能)
+#### [自定义日志](https://github.com/rakuyoMo/RaLog/wiki/自定义日志)
+
 
