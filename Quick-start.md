@@ -1,20 +1,20 @@
-> The following content will tell you how to use the library, but basically does not involve "**why do this**" and "**what does this type mean**".
+> The following will show you how to use the library, but will barely cover "**why do this**" and "**what does this type mean**".
 > 
-> See other wikis for more details. For complete code examples, please refer to the demo provided with the repository (under the ʻExamples` directory).
+> See the other wiki for more details, and see the demo that comes with the repository (in the `Examples` directory) for full code examples.
 
 ## Print Log
 
-### Output to the console
+### Output to Console
 
-`RaLog` provides `Log` type, which can be used to print logs:
+`RaLog` provides a `Log` type by which logs can be printed:
 
 ```swift
 Log.debug("This is a log.")
 ```
 
-After running the above code in the **Debug** environment, the following will be output in the console:
+After running the above code in the **Debug** environment, the console will output the following.
 
-> (`RaLog` does not print logs by default in **Release** environment)
+> (`RaLog` does not print logs by default in **Release** environments)
 
 ```
 [↓ In `viewDidLoad()` of ViewController.swift:32 ↓]
@@ -23,7 +23,7 @@ After running the above code in the **Debug** environment, the following will be
 
 ### Log Flags
 
-In addition to the `debug` flag used above, `RaLog` also provides other **6** log flags. The complete list of flags is as follows:
+In addition to the `debug` flag used above, `RaLog` also provides other **6** log flags. The complete list of flags is as follows.
 
 | Name | Output | Call Method | Parameter |
 | --- | --- | --- | --- |
@@ -34,5 +34,3 @@ In addition to the `debug` flag used above, `RaLog` also provides other **6** lo
 | deinit | ⁉️ Deinit | `Log.deinit(...)` | `AnyObject?` |
 | jump | 👋 Jump | `Log.appear(...)`, `Log.disappear(...)` | `UIViewController` Generic |
 | javascript |🔥 Javascript| `Log.javascript(...)` | `Any?` |
-
-
