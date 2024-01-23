@@ -1,26 +1,24 @@
-# RaLog
-
 <p align="center">
-<img src="https://raw.githubusercontent.com/rakuyoMo/RaLog/master/Images/logo.png" alt="RaLog" title="RaLog" width="1000"/>
+<img src="https://raw.githubusercontent.com/RakuyoKit/RaLog/master/Images/logo.png" alt="RaLog" title="RaLog" width="1000"/>
 </p>
 
 <p align="center">
 <a><img src="https://img.shields.io/badge/language-swift-ffac45.svg"></a>
-<a href="https://github.com/rakuyoMo/RaLog/releases"><img src="https://img.shields.io/cocoapods/v/RaLog.svg"></a>
-<a href="https://github.com/rakuyoMo/RaLog/blob/master/LICENSE"><img src="https://img.shields.io/cocoapods/l/RaLog.svg?style=flat"></a>
+<a href="https://cocoapods.org/pods/RaLog"><img src="https://img.shields.io/github/v/tag/RakuyoKit/RaLog.svg?include_prereleases=&sort=semver"></a>
+<a href="https://swift.org/package-manager/"><img src="https://img.shields.io/badge/SPM-supported-DE5C43.svg?style=flat"></a>
+<a href="https://raw.githubusercontent.com/RakuyoKit/RaLog/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-black"></a>
 </p>
 
-> [中文](https://github.com/rakuyoMo/RaLog/blob/master/README_CN.md)
+> [中文](https://github.com/RakuyoKit/RaLog/blob/master/README_CN.md)
  
 `RaLog` is a lightweight, highly customizable, protocol-oriented logging framework.
 
 By using the types provided by the framework, or custom management classes, you can quickly build your own logging component.
 
-## Prerequisites
+## Requirements
 
-- Devices running **iOS 10** and above.
-- Compiled with **Xcode 10** and above.
-- **Swift 5.0** and above.
+- iOS 12.0+ / macOS 10.14+ / tvOS 12.0+ / watchOS 5.0+
+- Swift 5.0+
 
 ## Install
 
@@ -30,6 +28,12 @@ By using the types provided by the framework, or custom management classes, you 
 pod 'RaLog'
 ```
 
+### Swift Package Manager
+
+```swift
+.Package(url: "https://github.com/RakuyoKit/RaLog.git", ...)
+```
+
 ## Features
 
 - [x] Out of the box, easy to configure.
@@ -37,11 +41,11 @@ pod 'RaLog'
 - [x] Provides two caching modes: **disk cache** and **memory cache**.
 - [x] Supports **filtering** log by file or log category.
 - [x] **Protocol oriented**, provides a very high degree of freedom to customize logging operations.
-- [x] can be used with [ColaCup](https://github.com/rakuyoMo/ColaCup) to view log data visually.
+- [x] can be used with [ColaCup](https://github.com/RakuyoKit/ColaCup) to view log data visually.
 
 ## Usage
 
-For related content, see wiki: [Quick Start](https://github.com/rakuyoMo/RaLog/wiki/Quick-start).
+For related content, see wiki: [Quick Start](https://github.com/RakuyoKit/RaLog/wiki/Quick-start).
 
 ## Preview
 
@@ -115,4 +119,4 @@ When the `ViewController` controller is about to be accessed, the console will o
 
 ## License
 
-`RaLog` is available under the **MIT** license. For more information, see [LICENSE](https://github.com/rakuyoMo/RaLog/blob/master/LICENSE).
+`RaLog` is available under the **MIT** license. For more information, see [LICENSE](https://github.com/RakuyoKit/RaLog/blob/master/LICENSE).
