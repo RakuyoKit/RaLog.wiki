@@ -1,6 +1,6 @@
 > The following will show you how to use the library, but will barely cover "**why do this**" and "**what does this type mean**".
 > 
-> See the other wiki for more details, and see the demo that comes with the repository (in the `Examples` directory) for full code examples.
+> See the other wiki for more details, and see the demo that comes with the repository (in the `Demo` directory) for full code examples.
 
 ## Print Log
 
